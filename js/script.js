@@ -1,0 +1,1 @@
+console.log("Portal Centro Regional de Reabilitação carregado com sucesso.");
